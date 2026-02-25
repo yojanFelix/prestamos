@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Quinonez Felix Johan Alberto Grupo 302</title>
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+  <div class="container">
+    <div class="card">
+      <h1 class="title">Registro de Préstamo</h1>
+      <p class="subtitle">Quinonez Felix Johan Alberto — Grupo 302</p>
+
+      <form>
+        <div class="field">
+          <label for="nombre">Nombre</label>
+          <input type="text" id="nombre" name="Nombre" placeholder="Escribe tu nombre completo" />
+        </div>
+
+        <div class="field radio-group">
+          <label>Carrera</label>
+          <div class="radio-options">
+            <label class="radio-pill">
+              <input type="radio" name="carrera" value="Civil" />
+              Civil
+            </label>
+
+            <label class="radio-pill">
+              <input type="radio" name="carrera" value="Software" />
+              Software
+            </label>
+
+            <label class="radio-pill">
+              <input type="radio" name="carrera" value="Geodesia" />
+              Geodesia
+            </label>
+
+            <label class="radio-pill">
+              <input type="radio" name="carrera" value="Procesos Industriales" />
+              Procesos Industriales
+            </label>
+
+            <label class="radio-pill">
+              <input type="radio" name="carrera" value="Nanotecnologia" />
+              Nanotecnología
+            </label>
+          </div>
+        </div>
+
+        <div class="field">
+          <label for="grupo">Grupo</label>
+          <input type="text" id="grupo" name="Grupo" placeholder="Ej. 302" />
+        </div>
+
+        <div class="field radio-group">
+          <label>Alum/Prof</label>
+          <div class="radio-options">
+            <label class="radio-pill">
+              <input type="radio" name="rol" value="Alumno" />
+              Alumno
+            </label>
+
+            <label class="radio-pill">
+              <input type="radio" name="rol" value="Profesor" />
+              Profesor
+            </label>
+          </div>
+        </div>
+
+        <div class="field">
+          <label for="prestamo">Prestamo</label>
+          <input type="text" id="prestamo" name="Prestamo" placeholder="Ej. Proyector" />
+        </div>
+
+        <div class="grid-2">
+          <div class="field">
+            <label for="fecha_prestamo">Fecha de préstamo</label>
+            <input type="date" id="fecha_prestamo" name="FechaPrestamo" />
+          </div>
+
+          <div class="field">
+            <label for="hora_prestamo">Hora de préstamo</label>
+            <input type="datetime-local" id="hora_prestamo" name="HoraPrestamo" />
+            <div class="hint">Usa fecha y hora (datetime-local).</div>
+          </div>
+        </div>
+
+        <div class="grid-2">
+          <div class="field">
+            <label for="fecha_entrega">Fecha de entrega</label>
+            <input type="date" id="fecha_entrega" name="FechaEntrega" />
+          </div>
+
+          <div class="field">
+            <label for="hora_entrega">Hora de entrega</label>
+            <input type="datetime-local" id="hora_entrega" name="HoraEntrega" />
+          </div>
+        </div>
+
+        <div class="actions">
+          <button type="submit">Guardar</button>
+        </div>
+      </form>
+    </div>
+  </div>
+</body>
+</html>
